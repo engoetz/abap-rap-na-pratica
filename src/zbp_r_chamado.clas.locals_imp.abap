@@ -183,6 +183,8 @@ CLASS lhc_Chamado IMPLEMENTATION.
         WITH CORRESPONDING #( keys )
       RESULT DATA(chamados).
 
+    CHECK chamados IS NOT INITIAL.
+
     SELECT FROM ZI_ClienteVH
       FIELDS Cliente
       FOR ALL ENTRIES IN @chamados
