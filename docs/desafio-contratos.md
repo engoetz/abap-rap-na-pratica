@@ -119,8 +119,7 @@ funcionando.
 
 ## Um aviso
 
-O erro comum no projeto final é procurar código pronto cedo demais. Uma solução de referência serve só para
-comparar, depois de fechar cada entrega. Ler código pronto dá a sensação de que você sabe; quem ensina de
-verdade é a mensagem de erro na sua tela.
+O erro comum no projeto final é procurar código pronto cedo demais. Ler código pronto dá a sensação de que
+você sabe; quem ensina de verdade é a mensagem de erro na sua tela.
 
 Quando terminar, publique o seu repositório e mostre o resultado.
